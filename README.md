@@ -1,5 +1,15 @@
-## Hi there 👋
+Hi, I'm Mitali 👋
+Computer Engineering Student | Aspiring Full-Stack Developer
 
+I'm a Computer Engineering student passionate about building web applications and exploring new technologies.
+
+🌱 Currently Learning
+Java and Object-Oriented Programming
+Backend Development
+Database Management
+Data Structures and Algorithms
+
+⭐ Always learning, building, and growing.
 <!--
 **LogicCraftDevops/LogicCraftDevops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
